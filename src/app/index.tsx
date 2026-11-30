@@ -31,7 +31,7 @@ export default function HomeScreen() {
             <View style={styles.locationContent}>
               <Text style={styles.locationLabel}>YOUR CAMPUS</Text>
               <Text style={styles.locationText}>
-                Mesa School of Business, Bengaluru
+                Scaler School of Technology, Bengaluru
               </Text>
             </View>
           </View>
